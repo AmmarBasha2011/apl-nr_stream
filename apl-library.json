@@ -1,0 +1,20 @@
+{
+  "name": "nr_stream",
+  "package": "nr-stream",
+  "version": "1.0.0",
+  "title": "مكتبة nr_stream — مكتبة nr للغة APL للغة APL",
+  "description": "مكتبة nr للغة APL. كلمات عربية للغة APL تلف حزمة nr.",
+  "entry": "nr_stream_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nr-stream"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nr_stream"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nr_stream"
+}
